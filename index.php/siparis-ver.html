@@ -1,0 +1,577 @@
+
+<!DOCTYPE html>
+<html lang="en-gb" dir="ltr">
+	
+<!-- Mirrored from http://localhost:8080/elifavci/index.php/siparis-ver by HTTrack Website Copier/3.x [XR&CO], Mon, 14 Dec 2026 15:07:15 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+		
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<meta charset="utf-8">
+	<meta name="generator" content="Helix Ultimate - The Most Popular Joomla! Template Framework.">
+	<title>Sipariş Ver</title>
+	<link href="../templates/shaper_helixultimate/images/favicon.ico" rel="icon" type="image/vnd.microsoft.icon">
+<link href="../media/vendor/joomla-custom-elements/css/joomla-alert.mineeda.css?0.4.1" rel="stylesheet">
+	<link href="../templates/shaper_helixultimate/css/font-awesome.min9974.css?7e44d0" rel="stylesheet">
+	<link href="../templates/shaper_helixultimate/css/bootstrap.min.css" rel="stylesheet">
+	<link href="../plugins/system/helixultimate/assets/css/system-j4.min.css" rel="stylesheet">
+	<link href="../media/system/css/joomla-fontawesome.min9974.css?7e44d0" rel="stylesheet">
+	<link href="../templates/shaper_helixultimate/css/template.css" rel="stylesheet">
+	<link href="../templates/shaper_helixultimate/css/presets/default.css" rel="stylesheet">
+	<style>/* 1. HEADER VE LOGO AYARLARI */
+#sp-header {
+    height: auto !important;
+    min-height: 75px !important;
+    padding: 10px 0 !important;
+}
+
+#sp-header .logo,
+#sp-logo .sp-column {
+    height: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: flex-start !important;
+}
+
+/* Üstteki BAŞARIR KOMİSYONEVİ yazısı (Yumuşak, göz yormayan kırık beyaz) */
+#sp-header .logo a,
+#sp-header .logo h1,
+#sp-header .logo strong,
+#sp-logo a,
+#sp-logo h1,
+#sp-logo strong {
+    color: #E2E4E3 !important;
+    font-size: 21px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.5px !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+}
+
+/* Alttaki MERSİN MEYVE SEBZE HALİ yazısı (Zarif füme/gümüş ton) */
+#sp-header .logo p,
+#sp-header .logo span,
+#sp-header .logo small,
+#sp-header .logo div,
+#sp-logo p,
+#sp-logo span,
+#sp-logo small,
+#sp-logo .logo-slogan {
+    color: #8A8E8C !important;
+    opacity: 1 !important;
+    font-size: 10.5px !important;
+    font-weight: 500 !important;
+    letter-spacing: 1.6px !important;
+    margin-top: 4px !important;
+    text-transform: uppercase !important;
+}
+
+.sp-megamenu-parent > li > a {
+    padding: 0 11px !important;
+    font-size: 14px !important;
+}
+
+/* 2. ANA SAYFA ÜRÜN KARTLARI */
+#urunler img {
+    width: 100% !important;
+    height: 220px !important;
+    object-fit: cover !important;
+    border-radius: 6px !important;
+    display: block !important;
+}
+
+#urunler .sppb-addon-single-image,
+#urunler .sppb-addon-single-image-container,
+#urunler .sppb-img-responsive {
+    width: 100% !important;
+}
+
+/* 3. SİPARİŞ VER SAYFASI ARKA PLAN, BAŞLIK VE FORM KARTI */
+body.siparis-sayfasi #sp-main-body,
+.com-contact-contact #sp-main-body {
+    background: linear-gradient(135deg, #1b2e1e 0%, #141414 100%) !important;
+    padding: 60px 15px !important;
+}
+
+.com-contact h1,
+.com-contact h2,
+.com-contact h3,
+.com-contact > h2,
+.com-contact > h3,
+.com-contact__header h2,
+.page-header h1,
+.page-header h2 {
+    text-align: center !important;
+    color: #ffffff !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    margin-bottom: 25px !important;
+}
+
+.com-contact__form {
+    max-width: 680px !important;
+    margin: 0 auto !important;
+    background: #ffffff !important;
+    padding: 40px !important;
+    border-radius: 14px !important;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35) !important;
+    border-top: 6px solid #2e7d32 !important;
+}
+
+/* Beyaz form kartının içindeki tüm başlık, etiket ve uyarı yazılarını koyu okunur yap */
+.com-contact__form,
+.com-contact__form legend,
+.com-contact__form label,
+.com-contact__form p,
+.com-contact__form span,
+.com-contact__form small,
+.com-contact__form .form-text,
+.com-contact__form .control-label {
+    color: #222222 !important;
+}
+
+/* Form kutularının içine yazılan metinleri ve yer tutucuları netleştir */
+.com-contact__form input.form-control,
+.com-contact__form textarea.form-control,
+.com-contact__form select.form-select {
+    border: 1px solid #d5d5d5 !important;
+    border-radius: 8px !important;
+    padding: 12px 14px !important;
+    background-color: #fafafa !important;
+    color: #111111 !important;
+}
+
+.com-contact__form input::placeholder,
+.com-contact__form textarea::placeholder {
+    color: #777777 !important;
+}
+
+.com-contact__form button[type="submit"] {
+    background-color: #2e7d32 !important;
+    border: none !important;
+    padding: 14px !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+    width: 100% !important;
+    margin-top: 10px !important;
+}
+
+/* 4. DETAY SAYFALARI (GALERİ, ÜRÜNLER, HİZMETLER, HABERLER) KOYU TEMA UYUMU */
+body:not(.com-contact-contact) #sp-main-body,
+#sp-page-builder {
+    background: linear-gradient(180deg, #141414 0%, #1d241e 50%, #141414 100%) !important;
+    color: #f0f0f0 !important;
+}
+
+/* Detay sayfalarındaki kaba yeşil/gri başlık şeritlerini şeffaf yap */
+#sp-page-builder .sppb-section {
+    background-color: transparent !important;
+}
+
+/* Detay sayfalarındaki devasa dikey boşlukları daralt */
+body:not(.itemid-101) #sp-page-builder .sppb-section {
+    padding-top: 25px !important;
+    padding-bottom: 15px !important;
+}
+
+/* Detay başlıklarını (GALERİ dahil) toparla ve altına yeşil çizgi çek */
+body:not(.itemid-101) #sp-page-builder h1,
+body:not(.itemid-101) #sp-page-builder h2,
+body:not(.itemid-101) #sp-page-builder h3,
+body:not(.itemid-101) #sp-page-builder .sppb-addon-title,
+body:not(.itemid-101) #sp-page-builder .sppb-section:first-of-type .sppb-addon-content {
+    color: #ffffff !important;
+    text-align: center !important;
+    position: relative !important;
+    padding-bottom: 12px !important;
+    margin-top: 10px !important;
+    margin-bottom: 10px !important;
+}
+
+body:not(.itemid-101) #sp-page-builder h1::after,
+body:not(.itemid-101) #sp-page-builder h2::after,
+body:not(.itemid-101) #sp-page-builder h3::after,
+body:not(.itemid-101) #sp-page-builder .sppb-addon-title::after,
+body:not(.itemid-101) #sp-page-builder .sppb-section:first-of-type .sppb-addon-content::after {
+    content: "" !important;
+    position: absolute !important;
+    bottom: 0 !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: 60px !important;
+    height: 3px !important;
+    background-color: #2e7d32 !important;
+    border-radius: 2px !important;
+}
+
+/* 5. MOBİL GÖRÜNÜM VE ÜÇ ÇİZGİ (OFF-CANVAS) MENÜ HİZALAMASI */
+#offcanvas-toggler > i,
+#offcanvas-toggler .fa-bars {
+    color: #ffffff !important;
+    font-size: 24px !important;
+}
+
+@media (max-width: 991px) {
+    /* En üstteki telefon/mail çubuğunu taşmayacak şekilde sığdır */
+    #sp-top-bar .container,
+    #sp-top-bar .row {
+        max-width: 100% !important;
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+    #sp-top-bar ul.sp-contact-info {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: flex-end !important;
+        gap: 8px !important;
+        font-size: 11px !important;
+    }
+    #sp-top-bar ul.sp-contact-info li {
+        margin: 0 !important;
+    }
+
+    /* Logo solda, üç çizgi ikonu tam sağ kenarda hizalanır */
+    #sp-header .container {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+    }
+    #sp-header .row {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        width: 100% !important;
+        margin: 0 !important;
+    }
+    #sp-logo {
+        flex: 0 1 auto !important;
+        width: auto !important;
+        max-width: 78% !important;
+        padding: 0 !important;
+    }
+    #sp-menu {
+        flex: 0 0 auto !important;
+        width: auto !important;
+        margin-left: auto !important;
+        padding: 0 !important;
+        display: flex !important;
+        justify-content: flex-end !important;
+    }
+    .sp-megamenu-wrapper {
+        display: flex !important;
+        justify-content: flex-end !important;
+        align-items: center !important;
+    }
+    #offcanvas-toggler {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-end !important;
+        margin-left: auto !important;
+        width: auto !important;
+        height: 40px !important;
+        cursor: pointer !important;
+    }
+    #offcanvas-toggler::before {
+        content: "☰" !important;
+        color: #ffffff !important;
+        font-size: 26px !important;
+        line-height: 1 !important;
+    }
+    #offcanvas-toggler > i {
+        display: none !important;
+    }
+}</style>
+	<style>.sp-megamenu-parent > li > a, .sp-megamenu-parent > li > span, .sp-megamenu-parent .sp-dropdown li.sp-menu-item > a{font-family: 'Arial', sans-serif;text-decoration: none;}
+</style>
+	<style>.menu.nav-pills > li > a, .menu.nav-pills > li > span, .menu.nav-pills .sp-dropdown li.sp-menu-item > a{font-family: 'Arial', sans-serif;text-decoration: none;}
+</style>
+<script src="../media/vendor/jquery/js/jquery.min8a0c.js?3.7.1"></script>
+	<script src="../media/legacy/js/jquery-noconflict.min1fec.js?504da4"></script>
+	<script src="../media/mod_menu/js/menu.min9974.js?7e44d0" type="module"></script>
+	<script type="application/json" class="joomla-script-options new">{"data":{"breakpoints":{"tablet":991,"mobile":480},"header":{"stickyOffset":"100"}},"joomla.jtext":{"ERROR":"Error","MESSAGE":"Message","NOTICE":"Notice","WARNING":"Warning","SUCCESS":"Success","JCLOSE":"Close","JOK":"OK","JOPEN":"Open","JLIB_FORM_CONTAINS_INVALID_FIELDS":"The form cannot be submitted as it's missing required data. <br> Please correct the marked fields and try again.","JLIB_FORM_FIELD_REQUIRED_VALUE":"Please fill in this field","JLIB_FORM_FIELD_REQUIRED_CHECK":"One of the options must be selected","JLIB_FORM_FIELD_INVALID_VALUE":"This value is not valid"},"system.paths":{"root":"\/elifavci","rootFull":"http:\/\/localhost:8080\/elifavci\/","base":"\/elifavci","baseFull":"http:\/\/localhost:8080\/elifavci\/"},"csrf.token":"fdb6cb8520fd8d0fa7714f2c70482b1b","system.keepalive":{"interval":840000,"uri":"\/elifavci\/index.php\/component\/ajax?format=json"}}</script>
+	<script src="../media/system/js/core.min23b9.js?a3d8f8"></script>
+	<script src="../media/system/js/keepalive.mind5a8.js?08e025" type="module"></script>
+	<script src="../media/system/js/fields/validate.min0e45.js?75ac5d" type="module"></script>
+	<script src="../media/vendor/bootstrap/js/alert.min9b16.js?5.3.8" type="module"></script>
+	<script src="../media/vendor/bootstrap/js/button.min9b16.js?5.3.8" type="module"></script>
+	<script src="../media/vendor/bootstrap/js/carousel.min9b16.js?5.3.8" type="module"></script>
+	<script src="../media/vendor/bootstrap/js/collapse.min9b16.js?5.3.8" type="module"></script>
+	<script src="../media/vendor/bootstrap/js/dropdown.min9b16.js?5.3.8" type="module"></script>
+	<script src="../media/vendor/bootstrap/js/modal.min9b16.js?5.3.8" type="module"></script>
+	<script src="../media/vendor/bootstrap/js/offcanvas.min9b16.js?5.3.8" type="module"></script>
+	<script src="../media/vendor/bootstrap/js/popover.min9b16.js?5.3.8" type="module"></script>
+	<script src="../media/vendor/bootstrap/js/scrollspy.min9b16.js?5.3.8" type="module"></script>
+	<script src="../media/vendor/bootstrap/js/tab.min9b16.js?5.3.8" type="module"></script>
+	<script src="../media/vendor/bootstrap/js/toast.min9b16.js?5.3.8" type="module"></script>
+	<script src="../media/system/js/showon.min8da8.js?e51227" type="module"></script>
+	<script src="../media/system/js/messages.minee3c.js?9a4811" type="module"></script>
+	<script src="../templates/shaper_helixultimate/js/inert.min.js"></script>
+	<script src="../templates/shaper_helixultimate/js/main.js"></script>
+	<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"http://localhost:8080/elifavci/#/schema/Organization/base","name":"Başarır Komisyon","url":"http://localhost:8080/elifavci/"},{"@type":"WebSite","@id":"http://localhost:8080/elifavci/#/schema/WebSite/base","url":"http://localhost:8080/elifavci/","name":"Başarır Komisyon","publisher":{"@id":"http://localhost:8080/elifavci/#/schema/Organization/base"}},{"@type":"WebPage","@id":"http://localhost:8080/elifavci/#/schema/WebPage/base","url":"http://localhost:8080/elifavci/index.php/siparis-ver","name":"Sipariş Ver","isPartOf":{"@id":"http://localhost:8080/elifavci/#/schema/WebSite/base"},"about":{"@id":"http://localhost:8080/elifavci/#/schema/Organization/base"},"inLanguage":"en-GB"},{"@type":"Person","@id":"http://localhost:8080/elifavci/#/schema/com_contact/contact/1","name":"Başarır Komisyonevi Sipariş Hattı","isPartOf":{"@id":"http://localhost:8080/elifavci/#/schema/WebPage/base"}}]}</script>
+	<script>document.addEventListener("DOMContentLoaded", function() {
+  const links = document.querySelectorAll('header a, .sp-megamenu-parent a, nav a');
+  links.forEach(link => {
+    link.addEventListener('click', function() {
+      const href = this.getAttribute('href');
+      if (href && href.includes('#')) {
+        links.forEach(item => {
+          item.classList.remove('active');
+          if (item.parentElement) item.parentElement.classList.remove('active');
+        });
+        this.classList.add('active');
+        if (this.parentElement) this.parentElement.classList.add('active');
+      }
+    });
+  });
+});</script>
+	<script>template="shaper_helixultimate";</script>
+			</head>
+	<body class="site helix-ultimate hu com_contact com-contact view-contact layout-default task-none itemid-116 en-gb ltr sticky-header layout-fluid offcanvas-init offcanvs-position-right">
+
+		
+		
+		<div class="body-wrapper">
+			<div class="body-innerwrapper">
+				
+	<div class="sticky-header-placeholder"></div>
+
+<div id="sp-top-bar">
+	<div class="container">
+		<div class="container-inner">
+			<div class="row">
+				<div id="sp-top1" class="col-lg-6">
+					<div class="sp-column text-center text-lg-start">
+																			
+												
+					</div>
+				</div>
+
+				<div id="sp-top2" class="col-lg-6">
+					<div class="sp-column text-center text-lg-end">
+						
+													<ul class="sp-contact-info"><li class="sp-contact-phone"><span class="fas fa-phone" aria-hidden="true"></span> <a href="tel:+905437834040">+90 543 783 40 40</a></li><li class="sp-contact-email"><span class="far fa-envelope" aria-hidden="true"></span> <a href="mailto:basarircom@gmail.com">basarircom@gmail.com</a></li></ul>												
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<header id="sp-header">
+	<div class="container">
+		<div class="container-inner">
+			<div class="row align-items-center">
+
+				<!-- Left toggler if left/offcanvas -->
+				
+				<!-- Logo -->
+				<div id="sp-logo" class="col-auto">
+					<div class="sp-column">
+						<span class="logo"><a href="../index.html">BAŞARIR KOMİSYONEVİ</a></span><span class="logo-slogan">MERSİN MEYVE SEBZE HALİ</span>						
+					</div>
+				</div>
+
+				<!-- Menu -->
+				<div id="sp-menu" class="col-auto flex-auto">
+					<div class="sp-column d-flex justify-content-end align-items-center">
+						<nav class="sp-megamenu-wrapper d-flex" role="navigation" aria-label="Main Navigation"><ul class="sp-megamenu-parent menu-animation-fade-up d-none d-lg-block"><li class="sp-menu-item"><a   href="../index-2.html"  >Anasayfa</a></li><li class="sp-menu-item"><a   href="siparis-ver.html#hakkimizda"  >Hakkımızda</a></li><li class="sp-menu-item"><a   href="siparis-ver.html#urunler"  >Ürünler</a></li><li class="sp-menu-item"><a   href="siparis-ver.html#galeri"  >Galeri</a></li><li class="sp-menu-item"><a   href="siparis-ver.html#hizmetlerimiz"  >Hizmetlerimiz</a></li><li class="sp-menu-item"><a   href="#haberler"  >Haberler</a></li><li class="sp-menu-item"><a   href="siparis-ver.html#iletisim"  >İletişim</a></li><li class="sp-menu-item current-item active"><a aria-current="page"  href="siparis-ver.html"  >Sipariş Ver</a></li></ul></nav>						
+
+						<!-- Related Modules -->
+						<div class="d-none d-lg-flex header-modules align-items-center">
+							
+													</div>
+
+						<!-- Right toggler  -->
+													
+  <a id="offcanvas-toggler"
+     class="offcanvas-toggler-secondary offcanvas-toggler-right d-flex align-items-center"
+     href="#"
+     aria-label="Menu"
+     title="Menu">
+     <div class="burger-icon" aria-hidden="true"><span></span><span></span><span></span></div>
+  </a>											</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</header>
+				<main id="sp-main">
+					
+<section id="sp-section-1" >
+
+				
+	
+<div class="row">
+	<div id="sp-title" class="col-lg-12 "><div class="sp-column "></div></div></div>
+				
+	</section>
+
+<section id="sp-main-body" >
+
+										<div class="container">
+					<div class="container-inner">
+						
+	
+<div class="row">
+	
+<div id="sp-component" class="col-lg-12 ">
+	<div class="sp-column ">
+		<div id="system-message-container" aria-live="polite"></div>
+
+
+		
+		
+<div class="com-contact contact" itemscope itemtype="https://schema.org/Person">
+    
+            <div class="page-header">
+            <h1>
+                                <span class="contact-name" itemprop="name">Başarır Komisyonevi Sipariş Hattı</span>
+            </h1>
+        </div>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+            <h2>Toptan & Perakende Sipariş Formu</h2>
+        <div class="com-contact__form contact-form">
+    <form id="contact-form" action="http://localhost:8080/elifavci/index.php/siparis-ver" method="post" class="form-validate form-horizontal well">
+                                                            <fieldset class="m-0">
+                                            <legend>Lütfen sipariş detaylarınızı eksiksiz doldurun</legend>
+                                                                <div class="control-group field-spacer">
+			<span class="spacer"><span class="before"></span><span class="text"><label id="jform_spacer-lbl" class="">Zorunlu Alan</label></span><span class="after"></span></span>		 	</div>
+                                            <div class="control-group">
+			<label id="jform_contact_name-lbl" for="jform_contact_name" class="required">
+    Adınız Soyadınız / Firma Adı<span class="star" aria-hidden="true">&#160;*</span></label>
+		
+
+    
+    <input
+        type="text"
+        name="jform[contact_name]"
+        id="jform_contact_name"
+        value=""
+                class="form-control required" size="30"         required       >
+
+    
+
+	</div>
+                                            <div class="control-group">
+			<label id="jform_contact_email-lbl" for="jform_contact_email" class="required">
+    E-posta Adresiniz<span class="star" aria-hidden="true">&#160;*</span></label>
+		<input type="email" inputmode="email" name="jform[contact_email]" class="form-control validate-email required" id="jform_contact_email" value="" size="30" autocomplete="email" required>	</div>
+                                            <div class="control-group">
+			<label id="jform_contact_emailmsg-lbl" for="jform_contact_emailmsg" class="required">
+    İstenen Ürün (Örn: Sarımsak, Domates)<span class="star" aria-hidden="true">&#160;*</span></label>
+		
+
+    
+    <input
+        type="text"
+        name="jform[contact_subject]"
+        id="jform_contact_emailmsg"
+        value=""
+                class="form-control required" size="60"         required       >
+
+    
+
+	</div>
+                                            <div class="control-group">
+			<label id="jform_contact_message-lbl" for="jform_contact_message" class="required">
+    Miktar (Kg/Kasa) ve Teslimat Adresiniz<span class="star" aria-hidden="true">&#160;*</span></label>
+		<textarea name="jform[contact_message]" id="jform_contact_message"  cols="50"  rows="10" class="form-control required"       required       ></textarea>	</div>
+                                    </fieldset>
+                                                                                <div class="control-group">
+            <div class="controls">
+                <button class="btn btn-primary validate" type="submit">Siparişi Gönder</button>
+                <input type="hidden" name="option" value="com_contact">
+                <input type="hidden" name="task" value="contact.submit">
+                <input type="hidden" name="return" value="">
+                <input type="hidden" name="id" value="1:basarir-komisyonevi-siparis-hatti">
+                <input type="hidden" name="fdb6cb8520fd8d0fa7714f2c70482b1b" value="1">            </div>
+        </div>
+    </form>
+</div>
+    
+    
+    
+    
+    
+        </div>
+
+
+			</div>
+</div>
+</div>
+											</div>
+				</div>
+						
+	</section>
+
+<footer id="sp-footer" >
+
+						<div class="container">
+				<div class="container-inner">
+			
+	
+<div class="row">
+	<div id="sp-footer1" class="col-lg-12 "><div class="sp-column "></div></div></div>
+							</div>
+			</div>
+			
+	</footer>
+				</main>
+			</div>
+		</div>
+
+		<!-- Off Canvas Menu -->
+		<div class="offcanvas-overlay"></div>
+		<!-- Rendering the offcanvas style -->
+		<!-- If canvas style selected then render the style -->
+		<!-- otherwise (for old templates) attach the offcanvas module position -->
+					<div class="offcanvas-menu left-1 offcanvas-arrow-right" tabindex="-1" inert>
+	<div class="d-flex align-items-center justify-content-between p-3 pt-4">
+				<a href="#" class="close-offcanvas" role="button" aria-label="Close Off-canvas">
+			<div class="burger-icon" aria-hidden="true">
+				<span></span>
+				<span></span>
+				<span></span>
+			</div>
+		</a>
+	</div>
+	
+	<div class="offcanvas-inner">
+		<div class="d-flex header-modules mb-3">
+			
+					</div>
+		
+					<div class="sp-module "><div class="sp-module-content"><ul class="mod-menu mod-list menu nav-pills">
+<li class="item-101 default"><a href="../index-2.html" >Anasayfa</a></li><li class="item-102"><a href="siparis-ver.html#hakkimizda" >Hakkımızda</a></li><li class="item-103"><a href="siparis-ver.html#urunler" >Ürünler</a></li><li class="item-107"><a href="siparis-ver.html#galeri" >Galeri</a></li><li class="item-106"><a href="siparis-ver.html#hizmetlerimiz" >Hizmetlerimiz</a></li><li class="item-108"><a href="#haberler" >Haberler</a></li><li class="item-104"><a href="siparis-ver.html#iletisim" >İletişim</a></li><li class="item-116 current active"><a href="siparis-ver.html" aria-current="page">Sipariş Ver</a></li></ul>
+</div></div>		
+		
+		
+		
+					
+				
+		<!-- custom module position -->
+		
+	</div>
+</div>		
+
+		
+		
+
+		<!-- Go to top -->
+					<a href="#" class="sp-scroll-up" aria-label="Scroll to top"><span class="fas fa-angle-up" aria-hidden="true"></span></a>
+					</body>
+
+<!-- Mirrored from http://localhost:8080/elifavci/index.php/siparis-ver by HTTrack Website Copier/3.x [XR&CO], Mon, 14 Dec 2026 15:07:16 GMT -->
+</html>
